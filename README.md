@@ -40,14 +40,14 @@ I'm Royce — an ML engineer working at the intersection of **biology and AI**. 
 
 | Project | What it does | Why it matters |
 | --- | --- | --- |
-| [**deepcatch**](https://github.com/rollroyces/deepcatch) | Performance-weighted multi-modal fusion for **ultra-early cfDNA cancer detection** (fragmentomics + methylation + sequence). | Targets 0.001% VAF sensitivity — multi-cancer screening before symptoms. |
+| [**deepcatch**](https://github.com/rollroyces/deepcatch) | Open-data benchmark for **multi-cancer early detection from cfDNA** — mutation panels plus a tumor-naive fragmentomics channel, scored on five public plasma cohorts. | Cross-study AUC **0.9684** on 627 samples; MIT, archived at [10.5281/zenodo.24788275](https://doi.org/10.5281/zenodo.24788275). |
 | [**mrnavax**](https://github.com/rollroyces/mrnavax) | Stdlib-only Python toolkit for the AI layers of **mRNA cancer therapy** — codon optimization, neoantigen screening, TrialGPT-style trial matching, LNP composition. Published on PyPI (v0.34.6) · 387 tests · 12 model adapters. | Bridges foundation models with therapeutic mRNA workflows. |
 | [**py-idp**](https://github.com/rollroyces/py-idp) | Production AI document processing: **23 LLM backends**, self-hosted OCR, HITL review, Pydantic schemas, FastAPI. | Real-world applied AI — 92% coverage, fuzzers, public `idp.console`, AGPL-3.0. |
 | [**deepcatch-methylation**](https://github.com/rollroyces/deepcatch-methylation) | CpG methylation-based cfDNA cancer detection — FinaleMe validation pipeline. | Companion to deepcatch, focused on the methylation channel. |
 | [**speaksql**](https://github.com/rollroyces/speaksql) | NL→SQL transpiler across **9 dialects** (Postgres, MySQL, Snowflake, BigQuery, SQL Server, Databricks, DuckDB, SQLite, SAP HANA). | Engineering-heavy language tooling — write once, query anywhere. |
 | [**ns-blowup**](https://github.com/rollroyces/ns-blowup) | Lean 4 + Mathlib4 formalization toward Navier–Stokes regularity. | Differentiator: formal-methods chops you don't usually see on ML eng resumes. |
 
-> See [**all 61 public repos →**](https://github.com/rollroyces?tab=repositories) for the full catalogue (cfDNA pipelines, quant signals, NL→SQL, formal math, LLM tooling).
+> See [**all 63 public repos →**](https://github.com/rollroyces?tab=repositories) for the full catalogue (cfDNA pipelines, quant signals, NL→SQL, formal math, LLM tooling).
 
 ## Selected work
 
@@ -94,7 +94,7 @@ Long-form posts on ML for biology, applied AI tooling, and formal methods — dr
 | --- | --- |
 | 🦈 Achievements | Pull Shark · Quickdraw · Starstruck · Pair Extraordinaire |
 | 🎓 Education | M.S. Applied Data Science — U-Michigan · bioinformatics — CUHK |
-| 📦 Public repos | [**61**](https://github.com/rollroyces?tab=repositories) · AGPL-3.0-or-later on the bigger ones |
+| 📦 Public repos | [**63**](https://github.com/rollroyces?tab=repositories) · AGPL-3.0-or-later on the bigger ones |
 | 🌍 Region | Hong Kong (HKT, UTC+8) · **open to remote and relocation worldwide** |
 | 🏅 Open source | Production-grade code, fuzz-tested, semantic-versioned releases |
 
@@ -107,16 +107,21 @@ Long-form posts on ML for biology, applied AI tooling, and formal methods — dr
 ## Selected figures
 
 <p align="center">
+  <a href="https://github.com/rollroyces/deepcatch/blob/main/docs/figures/paper_crossstudy.png"><img src="https://raw.githubusercontent.com/rollroyces/deepcatch/main/docs/figures/paper_crossstudy.png" alt="deepcatch cross-study figure: pooled out-of-fold AUC per seed, pooled sensitivity at three fixed specificity levels, and per-cancer sensitivity at the same levels" width="900"/></a>
+</p>
+<p align="center"><em>deepcatch — the preprint's cross-study figure: (a) pooled out-of-fold AUC per seed, (b) pooled sensitivity at three fixed specificity levels, (c) the same for the five largest cancers (<a href="https://github.com/rollroyces/deepcatch/blob/main/docs/figures/paper_crossstudy.png">figure</a> · <a href="https://doi.org/10.5281/zenodo.24788275">DOI</a> · <a href="https://github.com/rollroyces/deepcatch">repo</a>)</em></p>
+
+<p align="center">
   <a href="https://github.com/rollroyces/deepcatch/blob/main/docs/figures/fig1_pooled_roc.png"><img src="https://raw.githubusercontent.com/rollroyces/deepcatch/main/docs/figures/fig1_pooled_roc.png" alt="deepcatch pooled ROC curve across cancer types" width="900"/></a>
 </p>
 <p align="center"><em>deepcatch — pooled ROC across cancer types (<a href="https://github.com/rollroyces/deepcatch/blob/main/docs/figures/fig1_pooled_roc.png">fig1</a> · <a href="https://github.com/rollroyces/deepcatch">repo</a>)</em></p>
 
 <p align="center">
-  <a href="https://github.com/rollroyces/deepcatch/blob/main/docs/figures/fig4_sens_operating_points.png"><img src="https://raw.githubusercontent.com/rollroyces/deepcatch/main/docs/figures/fig4_sens_operating_points.png" alt="deepcatch sensitivity at multiple operating points" width="450"/></a>
+  <a href="https://github.com/rollroyces/deepcatch/blob/main/results/real_tcga_performance.png"><img src="https://raw.githubusercontent.com/rollroyces/deepcatch/main/results/real_tcga_performance.png" alt="deepcatch detection AUC against ctDNA tumour fraction: the mutation panel's LLR, the variant caller, and the called-variant count on its own" width="450"/></a>
   &nbsp;&nbsp;
   <a href="https://github.com/rollroyces/mrnavax/blob/main/docs/assets/pipeline.svg"><img src="https://raw.githubusercontent.com/rollroyces/mrnavax/main/docs/assets/pipeline.svg" alt="mrnavax pipeline: codon → variant → neoantigen → trial → LNP → manufactured mRNA vaccine" width="450"/></a>
 </p>
-<p align="center"><em>deepcatch — sensitivity operating points (<a href="https://github.com/rollroyces/deepcatch/blob/main/docs/figures/fig4_sens_operating_points.png">fig4</a>) &nbsp;·&nbsp; mrnavax — codon → variant → neoantigen → trial → LNP → manufactured mRNA (<a href="https://github.com/rollroyces/mrnavax/blob/main/docs/assets/pipeline.svg">SVG source</a>)</em></p>
+<p align="center"><em>deepcatch — the mutation panel against ctDNA tumour fraction (<a href="https://github.com/rollroyces/deepcatch/blob/main/results/real_tcga_performance.png">figure</a>) &nbsp;·&nbsp; mrnavax — codon → variant → neoantigen → trial → LNP → manufactured mRNA (<a href="https://github.com/rollroyces/mrnavax/blob/main/docs/assets/pipeline.svg">SVG source</a>)</em></p>
 
 <p align="center">
   <a href="https://github.com/rollroyces/py-idp/blob/main/docs/assets/demo-hitl.svg"><img src="https://raw.githubusercontent.com/rollroyces/py-idp/main/docs/assets/demo-hitl.svg" alt="py-idp HITL review mockup: receipt queue + extracted fields panel" width="450"/></a>
