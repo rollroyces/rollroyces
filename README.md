@@ -24,7 +24,7 @@
 
 I'm Royce — an ML engineer working at the intersection of **biology and AI**. I ship end-to-end systems: codon-optimized mRNA design, cfDNA fragmentomics pipelines for ultra-early cancer detection, and production AI tooling (LLM backends, OCR, NL→SQL) that runs at scale.
 
-- 🎓 **M.S. Applied Data Science**, University of Michigan · currently **bioinformatics** at CUHK
+- 🎓 **M.S. Applied Data Science**, University of Michigan · **MSc in Genomics and Bioinformatics**, CUHK (2026–)
 - 🧬 Day-job focus: **mRNA design × AI** (codon, UTR, structure, neoantigen, LNP) and **cfDNA fragmentomics + methylation** (0.001% VAF detection, multi-cancer)
 - 🛠️ Also ship applied AI systems — production document AI (FastAPI, 23 LLM backends), NL→SQL transpilers, agentic workflows
 - 🌏 Hong Kong (HKT, UTC+8) · **open to remote and relocation worldwide**
@@ -93,7 +93,7 @@ Long-form posts on ML for biology, applied AI tooling, and formal methods — dr
 | | |
 | --- | --- |
 | 🦈 Achievements | Pull Shark · Quickdraw · Starstruck · Pair Extraordinaire |
-| 🎓 Education | M.S. Applied Data Science — U-Michigan · bioinformatics — CUHK |
+| 🎓 Education | M.S. Applied Data Science — U-Michigan · MSc in Genomics and Bioinformatics — CUHK (2026–) |
 | 📦 Public repos | [**63**](https://github.com/rollroyces?tab=repositories) · AGPL-3.0-or-later on the bigger ones |
 | 🌍 Region | Hong Kong (HKT, UTC+8) · **open to remote and relocation worldwide** |
 | 🏅 Open source | Production-grade code, fuzz-tested, semantic-versioned releases |
