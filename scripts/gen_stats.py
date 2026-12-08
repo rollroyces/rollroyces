@@ -191,6 +191,46 @@ def langs_svg(s):
     return "\n".join(p)
 
 
+def record_history(s):
+    """Append this week's snapshot to assets/history.json.
+
+    A follower count on its own says nothing about direction — 38 today could
+    be 30 last month and 45 the month before. Keeping a dated series makes
+    growth visible, and it is the one number this profile is trying to move.
+
+    The file is a JSON list of {date, followers, stars, commits, public_repos}.
+    It is capped at the most recent 104 entries (two years of weekly runs).
+    """
+    path = "assets/history.json"
+    entries = []
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as fh:
+                entries = json.load(fh)
+        except (ValueError, OSError):
+            entries = []
+    if not isinstance(entries, list):
+        entries = []
+
+    today = datetime.date.today().isoformat()
+    # Replace today's entry if the workflow runs twice in one day, so a
+    # re-run does not inflate the series with a duplicate date.
+    entries = [e for e in entries if e.get("date") != today]
+    entries.append({
+        "date": today,
+        "followers": s["followers"],
+        "stars": s["stars"],
+        "commits": s["commits"],
+        "public_repos": s["public_repos"],
+    })
+    entries.sort(key=lambda e: e["date"])
+    entries = entries[-104:]
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(entries, fh, indent=2)
+        fh.write("\n")
+    return entries
+
+
 def main():
     token = None
     if "--token" in sys.argv:
@@ -226,7 +266,12 @@ def main():
         fh.write(stats_svg(s))
     with open("assets/langs.svg", "w", encoding="utf-8") as fh:
         fh.write(langs_svg(s))
+    history = record_history(s)
     print(json.dumps(s, indent=2))
+    if len(history) >= 2:
+        first, last = history[0], history[-1]
+        print(f"followers: {first['followers']} ({first['date']}) -> "
+              f"{last['followers']} ({last['date']})")
 
 
 if __name__ == "__main__":
