@@ -14,7 +14,7 @@
 <p>
   <img src="https://img.shields.io/github/stars/rollroyces?style=flat-square&logo=github&label=Stars" alt="Total stars"/>
   <img src="https://img.shields.io/github/followers/rollroyces?style=flat-square&logo=github&label=Followers" alt="Followers"/>
-  <img src="https://img.shields.io/github/repos/rollroyces?per_page=1&style=flat-square&logo=github&label=Repos" alt="Public repos"/>
+  <img src="https://img.shields.io/github/v/release/rollroyces/deepcatch?style=flat-square&logo=github&label=deepcatch" alt="Latest deepcatch release"/>
 </p>
 </div>
 
@@ -104,7 +104,7 @@ Recent merged work: **[`med-air/CMC#29`](https://github.com/med-air/CMC/pull/29)
 - [**nocoly-explorer**](https://github.com/rollroyces/nocoly-explorer) — Pull Nocoly data into a format your team can work with.
 
 **Quantitative**
-- [**vcp-signals**](https://github.com/rollroyces/vcp-signals) · [**vmaa**](https://github.com/rollroyces/vmaa) · [**mr-strategy**](https://github.com/rollroyces/mr-strategy) · [**worldquant-brain-research**](https://github.com/rollroyces/worldquant-brain-research) — VCP patterns, multi-market momentum, mean reversion, alpha research.
+- [**vcp-signals**](https://github.com/rollroyces/vcp-signals) · [**vmaa**](https://github.com/rollroyces/vmaa) · [**worldquant-brain-research**](https://github.com/rollroyces/worldquant-brain-research) — VCP patterns, multi-market momentum, mean reversion, alpha research.
 
 **Built and shipped**
 - [**buseta-hk**](https://github.com/rollroyces/buseta-hk) — Real-time Hong Kong transit arrivals, bilingual, zero build step.
